@@ -1,0 +1,4 @@
+This repository contains the implementation of deep learning frameworks for retinal artery and vein (A/V) segmentation in colour fundus images. It explores several U-Net-based architectures, including standard U-Net, Attention U-Net, U-Net++, and W-Net, for multi-class segmentation of retinal vessels into arteries, veins, and background, with an additional class to represent overlapping vessels. The repository also investigates different loss function strategies to address class imbalance and improve segmentation performance, including a proposed combination of Focal Loss and Weighted Cross-Entropy (WCE) for binary segmentation, as well as Dice Loss combined with Weighted Cross-Entropy for multi-class segmentation. The implementations include model architectures, training and evaluation pipelines, and segmentation visualisation tools.
+
+
+<img width="920" height="485" alt="image" src="https://github.com/user-attachments/assets/cd709362-26cd-4bb8-968c-d88f659fb8dc" />
